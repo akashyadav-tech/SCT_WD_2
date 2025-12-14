@@ -1,5 +1,6 @@
 # SCT_WD_2
-Stopwatch Web Application
+
+•Stopwatch Web Application
 
 Task 02 – SkillCraft Technology Internship
 
